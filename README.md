@@ -8,16 +8,13 @@ Business development and partnerships, based in Rennes, France. I build the tool
 
 ### Partnership management hub with analytics (private: company data)
 The system I run my affiliate partner book from every day, replacing spreadsheets and manual weekly reports.
-- **Data pipeline:** pulls partner performance from the program's admin panel and partner records from the CRM API, refreshed daily.
-- **KPI dashboard:** month-by-month revenue, top partners, new and repeat sellers, partners above payout thresholds, and quarter-to-date vs last year.
-- **Daily sales view:** partner-by-partner sales, new buyers and first-ever sales.
-- **Prioritisation:** a Today view that ranks partners by group and priority, with partner ratings, notes, tasks and contact rhythm.
-- **Market signals:** watches partners' public YouTube and Telegram channels and logs public brand mentions.
-- **AI assistant:** a built-in Claude assistant with read-only access that answers questions about the data and can add follow-up tasks.
-- **Partner follow-up:** email drafting and sending, with a sent log per partner.
-- **Desktop app:** packaged as a native Mac app, plus a read-only demo mode for presentations.
+- **Daily data refresh:** brings partner performance and partner records together in one place.
+- **KPI dashboard:** revenue trends, top partners, new and repeat sellers, and progress against targets.
+- **Prioritisation:** a daily view of which partners need attention, with notes, tasks and contact rhythm.
+- **AI assistant:** a built-in Claude assistant with read-only access that answers questions about the data.
+- **Partner follow-up:** drafting and tracking partner communication.
 
-Stack: Python, JavaScript, Claude Code, CRM API. Demo available on request.
+Stack: Python, JavaScript, Claude Code. Demo available on request.
 
 ### Exam prep platform with a game reward layer
 Study sites I built for my own exams at Rennes School of Business: one hub, seven subjects, each prep built from the course material. · [live](https://ng302-negotiation-exam-prep.vercel.app)
