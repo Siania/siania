@@ -41,7 +41,7 @@ Client website for a concrete construction company in Uusimaa, Finland. · [live
 - Privacy policy and e-invoicing details for business customers; hosted on Vercel.
 
 ### Concrete Takeoff & Bidding Tool
-Upload architectural PDFs and get a commercial offer for concrete foundations. OCR and line detection read the drawings; the tool turns the measurements into a priced quote. (Next.js, TypeScript) · [repo](https://github.com/Siania/concreate) · [live](https://concreate-two.vercel.app)
+Upload architectural PDFs and get a commercial offer for concrete foundations. OCR and line detection read the drawings; the tool turns the measurements into a priced quote. (Next.js, TypeScript) · Sold to a client; no longer public.
 
 ### Linklingo: LinkedIn voice & About
 Rewrites a LinkedIn About section in the user's own voice from their uploaded documents. Node/Express backend that can switch between OpenAI, Gemini and xAI models. · [repo](https://github.com/Siania/linklingo) · [live](https://linklingo.vercel.app)
