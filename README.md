@@ -7,7 +7,7 @@ Business development and partnerships, based in Rennes, France. I build the tool
 ## Systems I've built
 
 ### Partnership management hub with analytics (private: company data)
-The system I run an affiliate partner program from every day, replacing spreadsheets and manual weekly reports.
+The system I run my affiliate partner book from every day, replacing spreadsheets and manual weekly reports.
 - **Data pipeline:** pulls partner performance from the program's admin panel and partner records from the CRM API, refreshed daily.
 - **KPI dashboard:** month-by-month revenue, top partners, new and repeat sellers, partners above payout thresholds, and quarter-to-date vs last year.
 - **Daily sales view:** partner-by-partner sales, new buyers and first-ever sales.
@@ -24,7 +24,7 @@ Study sites I built for my own exams at Rennes School of Business: one hub, seve
 - **Recall cards** on spaced repetition: missed cards come back the same session, known ones after 1 and 3 days.
 - **Timed exam answers** that you self-mark against key points; weak answers send their topics back into the cards.
 - **Mock exam, mixed quiz** and a Hofstede country comparator for the cross-cultural subjects.
-- **Rewards:** chips earned only by studying, spent on casino-style mini-games. No real money. Leaderboards use nicknames only.
+- **Rewards:** chips earned only by studying, spent on mini-games. No real money. Leaderboards use nicknames only.
 - Progress saved on the device; no account needed.
 - Next step, in planning: **StudyStakes**, an iPhone app where any student uploads their own course files and gets the same exam path.
 
