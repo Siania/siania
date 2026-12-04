@@ -7,7 +7,7 @@ Business development and partnerships, based in Rennes, France. I build the tool
 ## Systems I've built
 
 ### Partnership management hub with analytics (private: company data)
-The system I run my affiliate partner book from every day, replacing spreadsheets and manual weekly reports. I built it to decide which partners get my time first; my book has the highest growth of 4 managers in Q4 to date.
+The system I run my affiliate partner book from every day, replacing spreadsheets and manual weekly reports. I built it to decide which partners get my time first.
 - **Daily data refresh:** brings partner performance and partner records together in one place.
 - **KPI dashboard:** revenue trends, top partners, new and repeat sellers, and progress against targets.
 - **Prioritisation:** a daily view of which partners need attention, with notes, tasks and contact rhythm.
