@@ -19,12 +19,12 @@ The system I run an affiliate partner program from every day, replacing spreadsh
 
 Stack: Python, JavaScript, Claude Code, CRM API. Demo available on request.
 
-### Exam prep platform with a casino reward layer
+### Exam prep platform with a game reward layer
 Study sites I built for my own exams at Rennes School of Business: one hub, seven subjects, each prep built from the course material. · [live](https://ng302-negotiation-exam-prep.vercel.app)
 - **Recall cards** on spaced repetition: missed cards come back the same session, known ones after 1 and 3 days.
 - **Timed exam answers** that you self-mark against key points; weak answers send their topics back into the cards.
 - **Mock exam, mixed quiz** and a Hofstede country comparator for the cross-cultural subjects.
-- **Casino:** chips earned only by studying, spent on casino-style mini-games. No real money. Leaderboards use nicknames only.
+- **Rewards:** chips earned only by studying, spent on casino-style mini-games. No real money. Leaderboards use nicknames only.
 - Progress saved on the device; no account needed.
 - Next step, in planning: **StudyStakes**, an iPhone app where any student uploads their own course files and gets the same exam path.
 
